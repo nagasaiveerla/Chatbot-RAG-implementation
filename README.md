@@ -5,25 +5,15 @@
 
 **A modern, feature-rich AI chatbot with document analysis, web search, and ChatGPT-inspired UI**
 
+
+
+
 [🚀 Quick Start](#-quick-start) • [✨ Features](#-features) • [📖 Documentation](#-documentation) • [🔧 Configuration](#-configuration)
 
 </div>
 
 ---
 
-## 📋 Table of Contents
-
-- [✨ Features](#-features)
-- [🎯 Demo](#-demo)
-- [🚀 Quick Start](#-quick-start)
-- [🔧 Installation](#-installation)
-- [⚙️ Configuration](#️-configuration)
-- [🎨 UI Features](#-ui-features)
-- [📚 Usage](#-usage)
-- [🔌 API Integration](#-api-integration)
-- [📁 Project Structure](#-project-structure)
-- [🤝 Contributing](#-contributing)
-- [📄 License](#-license)
 
 ---
 
