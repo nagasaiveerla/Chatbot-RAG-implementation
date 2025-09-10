@@ -1,10 +1,11 @@
-# 🤖 Enhanced ChatBot
+# RAG ChatBot
 
 <div align="center">
   
 
 **A modern, feature-rich AI chatbot with document analysis, web search, and ChatGPT-inspired UI**
 
+<img width="1861" height="991" alt="image" src="https://github.com/user-attachments/assets/539ab244-634a-4d5b-a7eb-a5080864a00d" />
 
 
 
