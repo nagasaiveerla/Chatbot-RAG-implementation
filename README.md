@@ -56,12 +56,12 @@
 │                                  │   documents, and provide      │
 │  Response Mode: [Detailed ▼]     │   detailed responses.         │
 │                                  │                               │
-│  📄 Upload Document              │                               │
+│  Upload Document              │                               │
 │  [Drag and drop file here]       │                               │
 │                                  │                               │
 │  [Clear Chat] [Clear Docs]       │                               │
 │                                  │                               │
-│  📊 Status                       │                               │
+│   Status                       │                               │
 │  Documents: 3    Web Search:     │  [Message ChatBot...]         │
 └─────────────────────────────────────────────────────────────────┘
 ```
@@ -94,26 +94,26 @@ streamlit run app.py
 
 
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 enhanced-chatbot/
-├── 📄 app.py                    # Main Streamlit application
-├── 📁 models/
-│   └── 🧠 llm.py               # LLM model configurations
-├── 📁 utils/
-│   ├── 🔍 web_search_utils.py  # Web search functionality
-│   ├── 📊 rag_utils.py         # RAG system implementation
-│   └── 📄 file_processor.py    # Document processing
-├── 📁 config/
-│   └── ⚙️ config.py            # Configuration settings
-├── 📁 data/
-│   ├── 💾 vector_store/        # Persistent vector storage
-│   └── 📚 uploaded_docs/       # Temporary document storage
-├── 🎨 requirements.txt          # Python dependencies
-├── 🔧 .env.example             # Environment template
-├── 📖 README.md                # This file
-└── 📜 LICENSE                  # MIT License
+├── app.py                    # Main Streamlit application
+├── models/
+│   └── llm.py               # LLM model configurations
+├── utils/
+│   ├──web_search_utils.py  # Web search functionality
+│   ├── rag_utils.py         # RAG system implementation
+│   └── file_processor.py    # Document processing
+├── config/
+│   └── config.py            # Configuration settings
+├── data/
+│   ├── vector_store/        # Persistent vector storage
+│   └──uploaded_docs/       # Temporary document storage
+├── requirements.txt          # Python dependencies
+├──.env.example             # Environment template
+├── README.md                # This file
+└── LICENSE                  # MIT License
 ```
 
 
@@ -151,7 +151,7 @@ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
 
 ---
 
-## 🙏 Acknowledgments
+##  Acknowledgments
 
 - **Streamlit** - For the amazing web app framework
 - **LangChain** - For the powerful LLM orchestration
